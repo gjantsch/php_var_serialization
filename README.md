@@ -6,7 +6,7 @@ This package was created to facilitate the migration of PHP websites and applica
 ## Installation
 
 ```bash
-go get github.com/gjantsch/serializer
+go get github.com/gjantsch/php_var_serialization
 ```
 
 ## Usage
@@ -14,7 +14,7 @@ go get github.com/gjantsch/serializer
 ### Serialization
 
 ```go
-import "github.com/gjantsch/serializer"
+import "github.com/gjantsch/php_var_serialization"
 
 // Serialize a value to PHP format
 data := map[string]interface{}{
@@ -28,7 +28,7 @@ fmt.Printf("Serialized %v", serialized)
 ### Unserialization
 
 ```go
-import "github.com/gjantsch/serializer"
+import "github.com/gjantsch/php_var_serialization"
 
 // Unserialize PHP data
 phpData := `a:2:{s:4:"name";s:4:"John";s:3:"age";i:30;}`
